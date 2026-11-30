@@ -17,7 +17,7 @@ namespace Ichigo.IchigoCode.Cards.Uncommon;
 
 public class Chain() : IchigoCard(
     1,
-    CardType.Skill,
+    CardType.Power,
     CardRarity.Uncommon,
     TargetType.Self
 )
