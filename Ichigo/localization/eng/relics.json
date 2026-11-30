@@ -33,5 +33,9 @@
 
   "ICHIGO-GOKON_TEKKOU.title": "Gokon Tekkou",
   "ICHIGO-GOKON_TEKKOU.description": "[gold]Spiritual Fracture[/gold] applied through [gold]Soul Disruption[/gold] lasts 1 additional turn.",
-  "ICHIGO-GOKON_TEKKOU.flavor": "For when asking a soul to leave politely isn't working."
+  "ICHIGO-GOKON_TEKKOU.flavor": "For when asking a soul to leave politely isn't working.",
+
+  "ICHIGO-PROTECTIVE_CHARM.title": "Protective Charm",
+  "ICHIGO-PROTECTIVE_CHARM.description": "Whenever you take unblocked damage on your turn, heal the same amount. Can only trigger once per turn.",
+  "ICHIGO-PROTECTIVE_CHARM.flavor": "A charm that shields its bearer from harm, but only once each turn."
 }

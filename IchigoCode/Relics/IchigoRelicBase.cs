@@ -113,6 +113,13 @@ public abstract class IchigoRelicBase : IchigoRelic
             return;
         }
 
+        ICombatState? combatState = Owner.Creature.CombatState;
+        if (combatState is null)
+            return;
+    
+        if (combatState.CurrentSide != Owner.Creature.Side)
+            return;
+
         if (target.HasPower<TrueBankaiPower>() || target.HasPower<BankaiHosPower>())
             return;
 
